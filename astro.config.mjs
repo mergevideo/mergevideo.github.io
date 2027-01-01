@@ -4,7 +4,7 @@ import tailwind from '@astrojs/tailwind';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://mergevideo.github.io',
+  site: 'https://sys-dev-ops.github.io',
   integrations: [
     react(),
     tailwind({
